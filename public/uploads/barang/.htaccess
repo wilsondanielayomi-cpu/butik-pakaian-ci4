@@ -1,0 +1,5 @@
+# Folder foto produk: file di sini hanya boleh dibaca sebagai gambar, tidak boleh dijalankan sebagai skrip.
+<FilesMatch "\.(php|phtml|phar|php[0-9]|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI
